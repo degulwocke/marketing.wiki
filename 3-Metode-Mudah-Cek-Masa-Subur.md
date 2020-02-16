@@ -1,0 +1,3 @@
+Banyak yang belum mengetahui bahwa dengan mengetahui masa subur pada wanita dengan menggunakan [ovutest](https://femometer.co.id/id/yuk-kenalan-dengan-ovutest-dan-rencanakan-kehamilanmu/), ternyata bisa membantu dalam mendapatkan kehamilan. Jadi artinya, jika pasangan suami istri melakukan hubungan intim pada saat wanita tengah berada dalam masa subur, maka persentase untuk mendapatkan kehamilan ini, akan sangat besar sekali untuk berhasil. 
+
+Lalu pertanyaannya sekarang, bagaimana cara untuk mengetahui masa subur pada wanita ini? Nah untuk mengetahui masa kesuburan pada wanita ini, sejatinya kini bisa dilakukan dengan mudah tanpa serumit dulu. Yakni caranya adalah dengan menggunakan berbagai alat tes masa subur seperti berikut diantaranya
